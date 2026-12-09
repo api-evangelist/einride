@@ -76,7 +76,7 @@ Everything profiled for Einride is published on APIs.io rather than in this repo
 
 - [Einride BookingService API](https://apis.io/apis/einride/einride-bookingservice-api/) — The BookingService API from Einride — 7 operation(s) for bookingservice.
 - [Einride ShipmentService API](https://apis.io/apis/einride/einride-shipmentservice-api/) — The ShipmentService API from Einride — 6 operation(s) for shipmentservice.
-- [Einride Authentication Service API](https://apis.io/apis/einride/einride-authentication-service-api/) — The Authentication Service API from Einride — 1 operation(s) for authentication service.
+- [Einride Authentication Service API](https://apis.io/apis/einride/einride-authentication-service-api/) — The Authentication Service API from Einride, for authentication service.
 
 ### Published properties
 
@@ -94,6 +94,30 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Einride Agentic Access](https://apis.io/agentic-access/einride/einride-agentic-access/)
 
+#### JSON Schema (13)
+
+The data models the API reads and writes.
+
+- [bookv1beta1Unit](https://apis.io/schemas/einride/einride-bookv1beta1-unit/)
+- [Shipment service type](https://apis.io/schemas/einride/einride-shipment-service/)
+- [TourPreliminaryShipment](https://apis.io/schemas/einride/einride-tour-preliminary-shipment/)
+- [TourStop](https://apis.io/schemas/einride/einride-tour-stop/)
+- [v1beta1Address](https://apis.io/schemas/einride/einride-v1beta1-address/)
+- [v1beta1ExchangeSecretRequest](https://apis.io/schemas/einride/einride-v1beta1-exchange-secret-request/)
+- [v1beta1ExchangeSecretResponse](https://apis.io/schemas/einride/einride-v1beta1-exchange-secret-response/)
+- [v1beta1ListShipmentsResponse](https://apis.io/schemas/einride/einride-v1beta1-list-shipments-response/)
+- [v1beta1ListToursResponse](https://apis.io/schemas/einride/einride-v1beta1-list-tours-response/)
+- [v1beta1SearchToursResponse](https://apis.io/schemas/einride/einride-v1beta1-search-tours-response/)
+- [v1beta1Shipment](https://apis.io/schemas/einride/einride-v1beta1-shipment/)
+- [v1beta1Tour](https://apis.io/schemas/einride/einride-v1beta1-tour/)
+- [Holds vehicle information](https://apis.io/schemas/einride/einride-v1beta1-vehicle/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Einride Context](https://apis.io/jsonld/einride/einride-context/)
+
 #### Collections (3)
 
 Postman and Open Collection request collections.
@@ -108,6 +132,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Einride Auth Overlay](https://apis.io/overlays/einride/einride-auth-overlay/)
 - [Einride Book Overlay](https://apis.io/overlays/einride/einride-book-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Einride API Rules](https://apis.io/rules/einride/einride-rules/)
 
 #### Security (3)
 
@@ -133,18 +163,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 38.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 40.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 37.1 |
-| Contract governance | 4.5 |
-| Operational transparency | 28.9 |
+| Contract quality | 40.4 |
+| Contract governance | 18.2 |
+| Operational transparency | 28.6 |
 | Developer ergonomics | 37.5 |
-| Access clarity | 23.7 |
+| Access clarity | 23.4 |
 
-**Agent readiness 20.6** — agent-aware
+**Agent readiness 21.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -167,6 +197,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 26.5** — Horizontal (data, software, accessibility, platform)
 
