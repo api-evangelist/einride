@@ -76,7 +76,7 @@ Everything profiled for Einride is published on APIs.io rather than in this repo
 
 - [Einride BookingService API](https://apis.io/apis/einride/einride-bookingservice-api/) — The BookingService API from Einride — 7 operation(s) for bookingservice.
 - [Einride ShipmentService API](https://apis.io/apis/einride/einride-shipmentservice-api/) — The ShipmentService API from Einride — 6 operation(s) for shipmentservice.
-- [Einride Authentication Service API](https://apis.io/apis/einride/einride-authentication-service-api/) — The Authentication Service API from Einride, for authentication service.
+- [Einride Authentication Service API](https://apis.io/apis/einride/einride-authentication-service-api/) — Authentication service.
 
 ### Published properties
 
